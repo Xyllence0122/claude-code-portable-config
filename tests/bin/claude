@@ -1,0 +1,17 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+case "$*" in
+  "plugin marketplace list")
+    printf '%s\n' \
+      'Configured marketplaces:' \
+      '  > claude-plugins-official' \
+      '  > cursor-plugins' \
+      '  > anthropic-agent-skills'
+    ;;
+  "plugin list")
+    printf '%s\n' 'Installed plugins:'
+    ;;
+  *)
+    ;;
+esac
